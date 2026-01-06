@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabang Dinas Pendidikan Wilayah VIII Karang Tinggi</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: url('lambang-pemerintahan-daerah-provinsi-bengkulu-terbaru.png'); /* Ganti dengan path atau URL gambar lambang pemerintahan daerah Provinsi Bengkulu terbaru yang sebenarnya */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color: #333;
+        }
+        .overlay {
+            background-color: rgba(255, 255, 255, 0.9); /* Overlay putih transparan untuk readability */
+            min-height: 100vh;
+            padding: 20px;
+        }
+        header {
+            background-color: rgba(0, 123, 255, 0.9); /* Semi-transparan untuk header */
+            color: white;
+            text-align: center;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        header p {
+            margin: 5px 0;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.95); /* Semi-transparan untuk konten */
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #007bff;
+        }
+        .visi-misi {
+            margin-bottom: 30px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            background-color: rgba(249, 249, 249, 0.9);
+        }
+        .visi-misi h3 {
+            color: #007bff;
+        }
+        .visi-misi ul {
+            list-style-type: none; /* Menghilangkan bullet atau nomor jika tidak diinginkan */
+            padding-left: 0;
+        }
+        .visi-misi li {
+            margin-bottom: 10px;
+        }
+        .data-section {
+            margin-bottom: 30px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            background-color: rgba(249, 249, 249, 0.9);
+        }
+        .data-section h3 {
+            margin-top: 0;
+            color: #333;
+        }
+        .data-section a {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #28a745;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+        .data-section a:hover {
+            background-color: #218838;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: rgba(0, 123, 255, 0.9);
+            color: white;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay">
+        <header>
+            <h1>PEMERINTAH PROVINSI BENGKULU<br>DINAS PENDIDIKAN DAN KEBUDAYAAN<br>CABANG DINAS PENDIDIKAN WIL. VIII<br>KARANG TINGGI</h1>
+            <p>Jalan Taman Hutan Raya Rajo Lelo Desa Dusun Baru 1 No. 25, Pondok Kubang, Bengkulu Tengah<br>Email: Cabangdikbudbenteng@gmail.com</p>
+        </header>
+        
+        <div class="container">
+            <h2>Tentang Kami</h2>
+            <p>Cabang Dinas Pendidikan Wilayah VIII Karang Tinggi berkomitmen untuk meningkatkan kualitas pendidikan di wilayah ini. Kami menyediakan berbagai sumber daya dan informasi terkait pendidikan, termasuk data guru, siswa, dan laporan bulanan.</p>
+            
+            <div class="visi-misi">
+                <h3>A. VISI</h3>
+                <p>“LAYANAN PERIMA DAN AKSES PENDIDIKAN YANG TUNTAS DAN BERKUALITAS MENUJU INSAN BENGKULU YANG CERDAS, MANDIRI, BERKARAKTER DAN KOMPETITIF”</p>
+                
+                <h3>B. MISI</h3>
+                <ul>
+                    <li>Meningkatkan tatakelola manajemen yang efektif dan efisien disemua lini penyelenggara pendidikan untuk semua;</li>
+                    <li>Meningkatkan layanan dan akses pendidikan disemua jenjang pendidikan secara tuntas dan berkualitas;</li>
+                    <li>Meningkatkan mutu dan relevansi layanan pendidikan disemua jenjang pendidikan untuk mewujudkan insan Bengkulu yang cerdas, mandiri dan berkarakter;</li>
+                    <li>Meningkatkan penyelenggaraan pendidikan yang tuntas dan berkualitas dengan mutu lulusan yang berkecakapan hidup (life skill), memiliki jiwa interpriner, dan berdaya saing (kompetitif) secara nasional maupun internasional;</li>
+                    <li>Meningkatkan upaya pengembangan, pembinaan dan pelestarian budaya dan keunggulan lokal Daerah Bengkulu;</li>
+                </ul>
+            </div>
+            
+            <h2>Data dan Sumber Daya Pendidikan</h2>
+            
+            <div class="data-section">
+                <h3>1. DATA GTK Bengkulu Tengah</h3>
+                <p>Folder Google Drive berisi data Guru dan Tenaga Kependidikan (GTK) Bengkulu Tengah.</p>
+                <a href="https://drive.google.com/drive/folders/11y9F9fK66_hXP4eQOInPH0w6ukdhuI92?usp=drive_link" target="_blank">Akses Folder DATA GTK Bengkulu Tengah</a>
+            </div>
+            
+            <div class="data-section">
+                <h3>2. DATA SISWA</h3>
+                <p>Folder Google Drive berisi data siswa terkait pendidikan di wilayah ini.</p>
+                <a href="https://drive.google.com/drive/folders/15nYyqv1WmJCm8kx3WrGR6lGSslJE3Xl1?usp=drive_link" target="_blank">Akses Folder DATA SISWA</a>
+            </div>
+            
+            <div class="data-section">
+                <h3>3. LAPORAN BULANAN</h3>
+                <p>Folder Google Drive berisi laporan bulanan terkait kegiatan pendidikan dan administrasi.</p>
+                <a href="https://drive.google.com/drive/folders/1WWZWyw1qFCDBxdKrgr9LY9esIdzPuS6c?usp=drive_link" target="_blank">Akses Folder LAPORAN BULANAN</a>
+            </div>
+        </div>
+        
+        <footer>
+            <p>&copy; 2023 Cabang Dinas Pendidikan Wilayah VIII Karang Tinggi. Semua hak dilindungi.</p>
+        </footer>
+    </div>
+</body>
+</html>
